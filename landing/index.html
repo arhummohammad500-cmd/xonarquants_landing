@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xonar Quants | Free WhatsApp trading learning group</title>
+  <meta name="description" content="Stopped out, then price ran to your target? Learn how to plan entries, stop losses and position size in the free Xonar Quants WhatsApp learning group. No tips, no calls.">
+  <meta name="theme-color" content="#17201b">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Xonar Quants">
+  <meta property="og:title" content="Stopped out, then it hit your target? Learn why.">
+  <meta property="og:description" content="Free WhatsApp learning group for Nifty and Bank Nifty traders. Learn the process. No tips, no calls.">
+  <meta property="og:image" content="/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/site.css?v=7">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"Xonar Quants","logo":"/assets/img/icon-512.png","description":"Trading education community for Indian market participants. Not a SEBI-registered investment adviser or research analyst."}
+  </script>
+  <script src="/api/config" defer></script>
+  <script src="/assets/js/track.js?v=7" defer></script>
+  <script src="/assets/js/main.js?v=7" defer></script>
+</head>
+<body>
+  <a class="sr-only" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="Xonar Quants, back to top">
+        <img src="/assets/img/mark-96.webp" width="34" height="37" alt="">
+        <span>Xonar Quants</span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#why" data-track="nav_why">Why it happens</a>
+        <a href="#learn" data-track="nav_learn">What you learn</a>
+        <a href="#calculator" data-track="nav_calculator">Risk calculator</a>
+        <a href="#faq" data-track="nav_faq">FAQ</a>
+        <a class="btn btn-gold" href="#join" data-cta="nav">Join free group</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero: the stop-loss trap from the ad -->
+    <section class="hero" id="top" data-section="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Stop loss <span class="hit">hit</span>. Then price <span class="ran">ran</span> to your target.</h1>
+          <p class="lede">It isn't bad luck. Price often visits the levels where most retail stop losses sit. Learn to plan entries, stop losses and position size in our free WhatsApp learning group.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#join" data-cta="hero">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>
+              Join the free learning group
+            </a>
+            <a class="btn btn-ghost" href="#why" data-cta="hero_secondary">See why it happens</a>
+          </div>
+          <ul class="hero-promise">
+            <li>Free to join</li>
+            <li>No tips or calls</li>
+            <li>Leave anytime</li>
+          </ul>
+        </div>
+
+        <figure class="trap" id="trap" aria-labelledby="trapTitle" style="margin:0">
+          <div class="trap-head"><strong id="trapTitle">The stop-loss trap</strong><span>Illustration, not live data</span></div>
+          <svg id="trapSvg" viewBox="0 0 600 340" role="img" aria-label="A price line rises after an entry, dips below the stop loss, then rallies to the target."></svg>
+          <p class="trap-caption" id="trapCaption" aria-live="polite"></p>
+          <div class="trap-controls">
+            <label class="sr-only" for="trapRange">Replay the move</label>
+            <input type="range" id="trapRange" min="0" max="1000" value="0">
+            <button type="button" id="trapReplay">Replay</button>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- The cycle -->
+    <section class="section ink" id="why" data-section="why">
+      <div class="wrap cycle-grid">
+        <div class="section-head">
+          <h2>The same day, again and again.</h2>
+          <p>Most retail traders don't lose on one big trade. They lose to a routine that repeats every morning.</p>
+        </div>
+        <div>
+          <ol class="cycle">
+            <li><h3>Morning entry, no plan</h3><p>A quick trade on a feeling or a forwarded tip. No idea where you're wrong.</p></li>
+            <li class="bad"><h3>Stop loss gets hit</h3><p>Placed where everyone else placed theirs, so price takes it out first.</p></li>
+            <li class="bad"><h3>Revenge trade</h3><p>Bigger size to win it back. No reason except the last loss.</p></li>
+            <li class="bad"><h3>Capital shrinks</h3><p>Week after week, until the account is gone or the trader quits.</p></li>
+          </ol>
+          <div class="break">
+            <strong>Ab ruk jaaiye.</strong>
+            <span class="muted">The fix isn't a better tip. It's a process you can repeat: plan the trade, size the risk, then decide.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Syllabus -->
+    <section class="section" id="learn" data-section="learn">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>What we teach in the group</h2>
+          <p>Short lessons on Nifty and Bank Nifty charts, in Hinglish, in the order a new trader needs them.</p>
+        </div>
+        <div class="syllabus">
+          <div class="lesson"><span class="n">1</span><h3>Where stop losses cluster</h3><p>Why price visits obvious levels before it moves, and how to stop placing your stop loss there.</p></div>
+          <div class="lesson"><span class="n">2</span><h3>Plan before you click</h3><p>Write down entry, stop loss and target before the trade, and what would make you skip it.</p></div>
+          <div class="lesson"><span class="n">3</span><h3>Position size from risk</h3><p>Decide how much you can lose first. The quantity comes from that, not from your mood.</p></div>
+          <div class="lesson"><span class="n">4</span><h3>Reading index structure</h3><p>Trend, range and key levels on Nifty and Bank Nifty, explained on real past charts.</p></div>
+          <div class="lesson"><span class="n">5</span><h3>Options without surprises</h3><p>Premium, time decay and volatility, so a right view doesn't still lose money.</p></div>
+          <div class="lesson"><span class="n">6</span><h3>Journal and stop revenge trading</h3><p>A simple trade journal and daily loss limit that break the cycle.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Calculator -->
+    <section class="section" id="calculator" data-section="calculator" style="padding-top:0">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Before your next trade: how much can you lose?</h2>
+          <p>Lesson 3 in one tool. Enter your numbers to see the most you'd lose and the quantity that keeps you inside that limit.</p>
+        </div>
+        <form class="calc" id="calc" novalidate>
+          <div class="calc-in">
+            <div class="field">
+              <label for="cCapital">Trading capital (₹)</label>
+              <input class="input" id="cCapital" inputmode="numeric" value="50,000" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="cRisk">Risk per trade <span class="hint">(most traders keep it at 1–2%)</span></label>
+              <div class="range-row"><input type="range" id="cRisk" min="0.25" max="5" step="0.25" value="1"><output id="cRiskOut" for="cRisk">1%</output></div>
+            </div>
+            <div class="row2">
+              <div class="field"><label for="cEntry">Entry price (₹)</label><input class="input" id="cEntry" inputmode="decimal" value="120"></div>
+              <div class="field"><label for="cStop">Stop-loss price (₹)</label><input class="input" id="cStop" inputmode="decimal" value="100"></div>
+            </div>
+            <div class="field">
+              <label for="cLot">Lot size <span class="hint">(optional, for options and futures)</span></label>
+              <input class="input" id="cLot" inputmode="numeric" placeholder="For example 75" autocomplete="off">
+            </div>
+          </div>
+          <div class="calc-out" aria-live="polite">
+            <div>
+              <div class="out-label">Most you should lose on this trade</div>
+              <div class="big-num" id="oLoss">₹500</div>
+            </div>
+            <div class="out-pair">
+              <div><div class="out-label">Quantity</div><div class="v" id="oQty">25</div></div>
+              <div><div class="out-label">Lots</div><div class="v" id="oLots">–</div></div>
+            </div>
+            <p class="calc-warn" id="oWarn"></p>
+            <p class="calc-note">Example maths for learning, not a recommendation to trade. Gaps and slippage can make a real loss bigger than planned.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- What it is / isn't -->
+    <section class="section" style="padding-top:0" data-section="promise">
+      <div class="wrap">
+        <div class="section-head"><h2>What the group is, and what it isn't</h2></div>
+        <div class="ledger">
+          <div>
+            <h3>You get</h3>
+            <ul>
+              <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#1e8a57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lessons on how to plan entry, stop loss and target</span></li>
+              <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#1e8a57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>The research process behind a trade, explained on past charts</span></li>
+              <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#1e8a57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Risk and position-sizing habits you can use on your own</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3>You won't get</h3>
+            <ul>
+              <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" fill="none" stroke="#c8372d" stroke-width="2.4" stroke-linecap="round"/></svg><span>Buy or sell calls, tips, or "sure-shot" levels</span></li>
+              <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" fill="none" stroke="#c8372d" stroke-width="2.4" stroke-linecap="round"/></svg><span>Promises of profit, accuracy or fixed returns</span></li>
+              <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" fill="none" stroke="#c8372d" stroke-width="2.4" stroke-linecap="round"/></svg><span>Personal advice on what you should trade</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Join -->
+    <section class="section ink" id="join" data-section="join">
+      <div class="wrap join-grid">
+        <div class="join-aside">
+          <img src="/assets/img/mark-192.webp" width="110" height="120" alt="Xonar Quants logo">
+          <h2>Join the free learning group</h2>
+          <p class="muted" style="margin-top:16px;font-size:1.1rem">Two quick steps, then the WhatsApp invite opens.</p>
+          <ul class="steps">
+            <li><b>Tell us how you trade</b>, so lessons match your level.</li>
+            <li><b>Add your name and WhatsApp number</b>, then tap Join in WhatsApp.</li>
+          </ul>
+        </div>
+
+        <div class="form-card" id="joinCard">
+          <div class="progress" aria-hidden="true"><i class="on"></i><i></i></div>
+          <form id="leadForm" novalidate>
+            <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" id="hpWebsite" tabindex="-1" autocomplete="off"></label></div>
+
+            <fieldset class="form-step active" data-step="1" style="border:0;padding:0;margin:0">
+              <p class="step-label">Step 1 of 2</p>
+              <legend class="sr-only">How do you trade?</legend>
+              <h3>How do you trade right now?</h3>
+              <div class="choices" role="group" aria-label="Trader type">
+                <button type="button" class="choice" data-value="Options Buyer" aria-pressed="false"><span class="dot"></span><span>Mostly options buying<small>Nifty / Bank Nifty CE and PE</small></span></button>
+                <button type="button" class="choice" data-value="Equity Trader" aria-pressed="false"><span class="dot"></span><span>Stocks, intraday or swing<small>Cash market</small></span></button>
+                <button type="button" class="choice" data-value="Options Seller" aria-pressed="false"><span class="dot"></span><span>Options selling<small>Writing and spreads</small></span></button>
+                <button type="button" class="choice" data-value="Beginner" aria-pressed="false"><span class="dot"></span><span>Just starting out<small>Haven't traded much yet</small></span></button>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-step" data-step="2" style="border:0;padding:0;margin:0">
+              <p class="step-label">Step 2 of 2</p>
+              <legend class="sr-only">Your name and WhatsApp number</legend>
+              <h3>Where should we send the invite?</h3>
+              <div class="field"><label for="fullName">Your name</label><input class="input" id="fullName" name="name" autocomplete="name" maxlength="60"></div>
+              <div class="field"><label for="mobile">WhatsApp number (10 digits)</label><input class="input" id="mobile" name="mobile" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="14" placeholder="98765 43210"></div>
+              <label class="consent"><input type="checkbox" id="consent"><span>Xonar Quants may contact me on phone or WhatsApp about the group. I've read the <a href="/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a> and <a href="/risk-disclaimer" target="_blank" rel="noopener">Risk Disclaimer</a>.</span></label>
+              <div class="form-nav"><button type="button" class="btn btn-ghost" data-back>Back</button><button type="submit" class="btn btn-gold" id="submitBtn">Join on WhatsApp</button></div>
+            </fieldset>
+
+            <p class="form-error" id="formError" role="alert"></p>
+            <p class="form-fine">Free. Educational content only, not investment advice. In a WhatsApp group, other members can see your number.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" data-section="faq">
+      <div class="wrap">
+        <div class="section-head"><h2>Questions people ask before joining</h2></div>
+        <div class="faq">
+          <details><summary>Is it really free?</summary><p>Yes. Joining the WhatsApp learning group costs nothing, and there's no card or payment step.</p></details>
+          <details><summary>Will you tell me what to buy or sell?</summary><p>No. Xonar Quants is not registered with SEBI as an investment adviser or research analyst, so we don't give buy or sell calls, tips or personal advice. We teach the process so you can make your own decisions.</p></details>
+          <details><summary>I'm a complete beginner. Is this for me?</summary><p>Yes. Lessons start with the basics: what a stop loss is, how to size a position and how to read an index chart. Pick "Just starting out" in the form.</p></details>
+          <details><summary>Which markets do you cover?</summary><p>Mainly Nifty and Bank Nifty, plus the general ideas behind trading stocks and index options.</p></details>
+          <details><summary>Can other members see my number?</summary><p>In a WhatsApp group, members can see each other's numbers and profile details, depending on your WhatsApp privacy settings. You can leave the group at any time.</p></details>
+          <details><summary>How do I stop messages from you?</summary><p>Leave the group, or reply "STOP" if we message you directly. You can also ask us to delete your details, as described in the Privacy Policy.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-top">
+        <a class="brand" href="#top"><img src="/assets/img/mark-96.webp" width="34" height="37" alt=""><span>Xonar Quants</span></a>
+        <nav aria-label="Footer">
+          <a href="#learn">What you learn</a>
+          <a href="#calculator">Risk calculator</a>
+          <a href="#join">Join</a>
+          <a href="/privacy-policy">Privacy Policy</a>
+          <a href="/risk-disclaimer">Risk Disclaimer</a>
+          <button type="button" class="link-btn" id="openConsent">Cookie settings</button>
+        </nav>
+      </div>
+      <p class="legal">Xonar Quants provides trading education only. It is not registered with SEBI as an investment adviser or research analyst and does not give buy/sell recommendations, tips or calls. Trading in securities, futures and options involves risk, including the loss of your capital. Charts on this page are illustrations, not live market data.</p>
+      <p class="legal">© <span id="year">2026</span> Xonar Quants</p>
+    </div>
+  </footer>
+
+  <div class="sticky-cta" id="stickyCta"><a class="btn btn-gold" href="#join" data-cta="sticky_mobile">Join the free learning group</a></div>
+
+  <aside class="nudge" id="nudge" aria-label="Join the free learning group" hidden>
+    <button type="button" class="nudge-close" id="nudgeClose" aria-label="Close">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <img src="/assets/img/mark-96.webp" width="44" height="48" alt="">
+    <div>
+      <p class="nudge-title">Learn where stop losses cluster</p>
+      <p class="nudge-text">Free WhatsApp learning group. No tips, no calls. Takes 20 seconds.</p>
+      <a class="btn btn-gold" href="#join" id="nudgeJoin">Join free</a>
+    </div>
+  </aside>
+
+  <div class="cookie" id="cookie" role="dialog" aria-labelledby="cookieTitle" aria-live="polite">
+    <p><strong id="cookieTitle">Can we measure your visit?</strong>We use analytics and Meta/Google ad tools to see which pages help and to improve our ads. Nothing is sold. <a href="/privacy-policy#cookies">Details</a></p>
+    <div class="row"><button type="button" class="btn btn-ghost" id="cookieNo">Necessary only</button><button type="button" class="btn btn-gold" id="cookieYes">Allow</button></div>
+  </div>
+</body>
+</html>
